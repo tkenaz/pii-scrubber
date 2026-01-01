@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Project internals (not for public)
+TODO.md
+DEVELOPMENT_PLAN.md
+
+# Test outputs
+tests/output/
+*.log
+
+# HuggingFace Space (separate deploy)
+huggingface_space/
+
+# Secrets
+.env
+*.pem
+*.key

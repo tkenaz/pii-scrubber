@@ -1,0 +1,18 @@
+Kundeninformation
+
+Name: [NAME_2]
+[DOB_2]
+[ADDRESS_1]
+[PHONE_2]
+E-Mail: [EMAIL_1]
+
+[HEALTH_PLAN_ID_1]
+AHV-Nummer: [NATIONAL_ID_1]
+
+Behandlungsgrund: Jährliche Kontrolluntersuchung
+
+Anmerkungen:
+Herr [NAME_1] ist seit 2015 Patient in unserer Praxis. Er nimmt regelmässig
+Medikamente für Bluthochdruck. Kontakt bei Rückfragen: [PHONE_1].
+
+Nächster Termin: [DOB_1]

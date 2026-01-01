@@ -1,0 +1,24 @@
+Patient Name: [NAME_2]
+[MRN_1]
+[DOB_1]
+[PHONE_2]
+Email: [EMAIL_1]
+
+Chief Complaint: Patient presents with persistent cough lasting 2 weeks.
+
+History of Present Illness:
+Mr. [NAME_1] reports that the cough started gradually and has worsened over the past week.
+He denies fever, chest pain, or shortness of breath. Patient lives at
+[ADDRESS_1], Springfield, and works in an office environment.
+
+Medications: Lisinopril 10mg daily for hypertension.
+
+Allergies: NKDA
+
+Social History: Non-smoker, occasional alcohol use.
+
+Plan: Chest X-ray ordered. Follow-up in 1 week or sooner if symptoms worsen.
+Contact patient at [PHONE_1] if urgent.
+
+[HEALTH_PLAN_ID_2] [HEALTH_PLAN_ID_1]
+[SSN_1]

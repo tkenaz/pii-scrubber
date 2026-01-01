@@ -1,0 +1,24 @@
+Patient Name: John Smith
+MRN: 123456789
+DOB: 01/15/1985
+Phone: 555-123-4567
+Email: john.smith@email.com
+
+Chief Complaint: Patient presents with persistent cough lasting 2 weeks.
+
+History of Present Illness:
+Mr. Smith reports that the cough started gradually and has worsened over the past week.
+He denies fever, chest pain, or shortness of breath. Patient lives at
+123 Main Street, Springfield, and works in an office environment.
+
+Medications: Lisinopril 10mg daily for hypertension.
+
+Allergies: NKDA
+
+Social History: Non-smoker, occasional alcohol use.
+
+Plan: Chest X-ray ordered. Follow-up in 1 week or sooner if symptoms worsen.
+Contact patient at 555-123-4567 if urgent.
+
+Insurance: Member ID ABC123456789
+SSN: 123-45-6789

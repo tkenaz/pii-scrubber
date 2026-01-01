@@ -1,0 +1,19 @@
+# PII Scrubber Dependencies
+
+# Core
+regex>=2023.0.0
+
+# LLM (only needed for full mode)
+torch>=2.0.0
+transformers>=4.56.0
+accelerate>=0.24.0
+
+# CLI
+click>=8.0.0
+tqdm>=4.65.0
+
+# Web UI (HuggingFace Space)
+gradio>=4.0.0
+
+# Development
+pytest>=7.0.0

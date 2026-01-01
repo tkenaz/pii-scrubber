@@ -1,0 +1,21 @@
+From: maria.gonzalez@company.com
+To: support@vendor.com
+Subject: Invoice Issue - Account #78432156
+
+Dear Support Team,
+
+I'm writing regarding invoice #INV-2024-4521 for our account.
+
+My details for reference:
+- Name: Maria Gonzalez
+- Company: Acme Corp
+- Phone: +1 (415) 555-0123
+- Address: 456 Oak Avenue, Suite 200, San Francisco, CA 94102
+
+The invoice shows a charge for services we didn't order. Please review and contact me at the number above or email maria.gonzalez@company.com.
+
+My credit card ending in 4532 was charged $1,299.00 on December 15th.
+
+Best regards,
+Maria Gonzalez
+Employee ID: EMP-78234

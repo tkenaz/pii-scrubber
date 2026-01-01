@@ -1,0 +1,18 @@
+Kundeninformation
+
+Name: Hans Müller
+Geburtsdatum: 15.03.1978
+Adresse: Bahnhofstrasse 42, 8001 Zürich
+Telefon: +41 44 123 45 67
+E-Mail: hans.mueller@email.ch
+
+Versicherungsnummer: CH-123-456-789
+AHV-Nummer: 756.1234.5678.90
+
+Behandlungsgrund: Jährliche Kontrolluntersuchung
+
+Anmerkungen:
+Herr Müller ist seit 2015 Patient in unserer Praxis. Er nimmt regelmässig
+Medikamente für Bluthochdruck. Kontakt bei Rückfragen: 044 123 45 67.
+
+Nächster Termin: 15.01.2026

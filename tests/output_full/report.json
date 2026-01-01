@@ -1,0 +1,65 @@
+{
+  "timestamp": "2025-12-31T17:10:22.675262",
+  "input_folder": "tests/test_documents",
+  "output_folder": "./tests/output_full",
+  "mode": "regex_only",
+  "summary": {
+    "files_processed": 3,
+    "files_failed": 0,
+    "total_pii_found": 30,
+    "by_type": {
+      "EMAIL": 5,
+      "FINANCIAL": 2,
+      "NAME": 6,
+      "PHONE": 5,
+      "ADDRESS": 3,
+      "DOB": 3,
+      "HEALTH_PLAN_ID": 2,
+      "NATIONAL_ID": 2,
+      "MRN": 1,
+      "SSN": 1
+    }
+  },
+  "files": [
+    {
+      "file": "business_email.txt",
+      "pii_found": 9,
+      "by_type": {
+        "EMAIL": 3,
+        "FINANCIAL": 2,
+        "NAME": 2,
+        "PHONE": 1,
+        "ADDRESS": 1
+      }
+    },
+    {
+      "file": "german_patient.txt",
+      "pii_found": 10,
+      "by_type": {
+        "NAME": 2,
+        "DOB": 2,
+        "ADDRESS": 1,
+        "PHONE": 2,
+        "EMAIL": 1,
+        "HEALTH_PLAN_ID": 1,
+        "NATIONAL_ID": 1
+      }
+    },
+    {
+      "file": "medical_note.txt",
+      "pii_found": 11,
+      "by_type": {
+        "NAME": 2,
+        "MRN": 1,
+        "DOB": 1,
+        "PHONE": 2,
+        "EMAIL": 1,
+        "ADDRESS": 1,
+        "HEALTH_PLAN_ID": 1,
+        "NATIONAL_ID": 1,
+        "SSN": 1
+      }
+    }
+  ],
+  "errors": []
+}

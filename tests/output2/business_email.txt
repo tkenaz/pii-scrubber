@@ -1,0 +1,21 @@
+From: [EMAIL_3]
+To: [EMAIL_2]
+Subject: Invoice Issue - [FINANCIAL_2]
+
+Dear Support Team,
+
+I'm writing regarding invoice #INV-2024-4521 for our account.
+
+My details for reference:
+- Name: [NAME_2]
+- Company: Acme Corp
+- [PHONE_1]
+- [ADDRESS_1]
+
+The invoice shows a charge for services we didn't order. Please review and contact me at the number above or email [EMAIL_1].
+
+My credit card [FINANCIAL_1] was charged $1,299.00 on December 15th.
+
+Best regards,
+[NAME_1]
+Employee ID: EMP-78234
